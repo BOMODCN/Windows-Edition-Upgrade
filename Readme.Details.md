@@ -249,8 +249,8 @@ dotnet publish .\src\UpgradeTool.csproj -c Release -r win-x64 -o .\publish\win-x
 
 ## 十二、反馈
 
-- GitHub 仓库：<https://github.com/ZHCOOL520/Windows-Edition-Upgrade>
-- Issues：<https://github.com/ZHCOOL520/Windows-Edition-Upgrade/issues>
+- GitHub 仓库：<https://github.com/BOMODCN/Windows-Edition-Upgrade>
+- Issues：<https://github.com/BOMODCN/Windows-Edition-Upgrade/issues>
 - QQ 邮箱：`zhcool520@qq.com`
 
 ---

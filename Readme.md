@@ -135,11 +135,22 @@ dotnet publish .\src\UpgradeTool.csproj -c Release -r win-x64 -o .\publish\win-x
 
 ## 八、问题反馈
 
-- GitHub 仓库：<https://github.com/ZHCOOL520/Windows-Edition-Upgrade>
-- 问题反馈：<https://github.com/ZHCOOL520/Windows-Edition-Upgrade/issues>
+- GitHub 仓库：<https://github.com/BOMODCN/Windows-Edition-Upgrade>
+- 问题反馈：<https://github.com/BOMODCN/Windows-Edition-Upgrade/issues>
 - QQ 邮箱：`zhcool520@qq.com`
 - 反馈时请附上运行日志：在执行方式页点「导出日志」保存成 txt 即可。
 
 ---
 
 作者个人网站：**https://zhcool.xyz**
+
+---
+
+## 作者与项目地址
+
+| 项目 | 说明 |
+| --- | --- |
+| 原作者账号 | **ZHCOOL520**（BOMOD 使用过的旧 GitHub 用户名，现已不指向本项目） |
+| 原项目地址 | <https://github.com/ZHCOOL520/Windows-Edition-Upgrade>（旧用户名已失效，链接可能打不开） |
+| 现作者 | **BOMOD** — <https://github.com/BOMODCN> |
+| 现项目地址 | <https://github.com/BOMODCN/Windows-Edition-Upgrade> |
