@@ -1,6 +1,6 @@
 @echo off
 REM 无损跨版本升级Windows V1.0.0
-REM 基于 M-M-C 的原始脚本重做, 中文版, 个人网站 zhcool.xyz
+REM 基于 M-M-C 的原始脚本重做, 中文版, 个人网站 bomod.cn
 REM 强制使用简体中文代码页, 避免中文系统下出现乱码或报错
 chcp 936 >nul 2>&1
 title 无损跨版本升级Windows V1.0.0

@@ -30,8 +30,8 @@ namespace UpgradeTool
         public const string AppName = "无损跨版本升级Windows";
         public const string Version = "V1.0.0";
 
-        public const string Website = "https://zhcool.xyz";
-        public const string RepoUrl = "https://github.com/ZHCOOL520/Windows-Edition-Upgrade";
+        public const string Website = "https://bomod.cn";
+        public const string RepoUrl = "https://github.com/BOMODCN/Windows-Edition-Upgrade";
         public const string QqMail = "zhcool520@qq.com";
 
         public const string ArgsNormal =

@@ -2,7 +2,7 @@
 
 Windows 10 / 11 / Server 就地升级与版本切换工具（EXE 版为主，附 BAT 版）
 
-> 作者个人网站：**https://zhcool.xyz**
+> 作者个人网站：**https://bomod.cn**
 >
 > V1.0.0 · 2026 年 11 月
 >
@@ -231,4 +231,4 @@ Windows 11 企业版 LTSC 2024（基于 24H2）已于 2024 年 10 月 1 日正�
 
 ---
 
-作者个人网站：**https://zhcool.xyz**
+作者个人网站：**https://bomod.cn**

@@ -255,4 +255,4 @@ dotnet publish .\src\UpgradeTool.csproj -c Release -r win-x64 -o .\publish\win-x
 
 ---
 
-作者个人网站：**https://zhcool.xyz**
+作者个人网站：**https://bomod.cn**

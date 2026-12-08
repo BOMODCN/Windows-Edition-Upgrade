@@ -2,7 +2,7 @@
 
 Windows 10 / 11 / Server 就地升级、版本切换，以及**实验性降级**工具（EXE 版为主，BAT 版已冻结）
 
-> 作者个人网站：**https://zhcool.xyz**
+> 作者个人网站：**https://bomod.cn**
 >
 > V1.0.0 · 2026 年 11 月
 >
@@ -142,7 +142,7 @@ dotnet publish .\src\UpgradeTool.csproj -c Release -r win-x64 -o .\publish\win-x
 
 ---
 
-作者个人网站：**https://zhcool.xyz**
+作者个人网站：**https://bomod.cn**
 
 ---
 

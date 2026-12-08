@@ -74,7 +74,7 @@ namespace UpgradeTool
             author.Text = "作者：ZHCOOL";
             Controls.Add(author);
 
-            LinkLabel site = Link("https://zhcool.xyz", 150);
+            LinkLabel site = Link("https://bomod.cn", 150);
             site.Click += delegate { OpenUrl(Data.Website); };
             Controls.Add(site);
 
